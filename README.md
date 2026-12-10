@@ -11,16 +11,18 @@ interested in low-level internals, performance and automation.
 
 ### stack
 
-<img src="https://skillicons.dev/icons?i=rust,go,py,cpp,c,ts,linux,docker,git&theme=dark" height="32" />
+<img src="https://skillicons.dev/icons?i=rust,go,py,cpp,c,cs,kotlin,java,js,ts,lua,zig,asm,nodejs,bun,deno,react,nextjs,html,css,tailwind,fastapi,flask,postgres,mysql,mongodb,redis,sqlite,linux,windows,ubuntu,debian,arch,docker,kubernetes,nginx,cloudflare,aws,gcp,git,github,githubactions,bash,powershell,vscode,visualstudio,androidstudio,cmake&theme=dark&perline=12" />
 
 ### activity
 
-<img src="https://github-readme-stats.vercel.app/api?username=snipe1337&show_icons=true&hide_border=true&theme=transparent&hide_title=true&hide_rank=true&text_color=999999&icon_color=999999" height="155" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=snipe1337&layout=compact&hide_border=true&theme=transparent&hide_title=true&text_color=999999" height="155" />
+<p>
+  <img src="https://github-stats-extended.vercel.app/api?username=snipe1337&show_icons=true&hide_border=true&theme=transparent&hide_title=true&hide_rank=true&text_color=999999&icon_color=999999" height="150" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=snipe1337&layout=compact&hide_border=true&theme=transparent&hide_title=true&text_color=999999" height="150" />
+</p>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=snipe1337&theme=transparent&hide_border=true&stroke=333333&ring=888888&fire=888888&currStreakNum=999999&currStreakLabel=999999&sideNums=999999&sideLabels=999999&dates=666666" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=snipe1337&bg_color=00000000&color=999999&line=777777&point=cccccc&area=true&area_color=555555&hide_border=true&hide_title=true" />
+<img width="100%" src="https://ghchart.rshah.org/777777/snipe1337" alt="contributions" />
 
 ### status
 
