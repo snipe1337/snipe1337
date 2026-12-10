@@ -9,9 +9,17 @@ interested in low-level internals, performance and automation.
 ![followers](https://img.shields.io/github/followers/snipe1337?label=followers&style=flat-square&color=555555)
 ![stars](https://img.shields.io/github/stars/snipe1337?label=stars&style=flat-square&color=555555)
 
+
 ### stack
 
-<img src="https://skillicons.dev/icons?i=rust,go,py,cpp,c,cs,kotlin,java,js,ts,lua,zig,asm,nodejs,bun,deno,react,nextjs,html,css,tailwind,fastapi,flask,postgres,mysql,mongodb,redis,sqlite,linux,windows,ubuntu,debian,arch,docker,kubernetes,nginx,cloudflare,aws,gcp,git,github,githubactions,bash,powershell,vscode,visualstudio,androidstudio,cmake&theme=dark&perline=12" />
+<img src="https://skillicons.dev/icons?i=rust,go,py,cpp,c,cs,kotlin,java,js,ts,lua,zig&theme=dark&perline=12" />
+
+<img src="https://skillicons.dev/icons?i=nodejs,bun,deno,react,nextjs,html,css,tailwind,fastapi,flask,postgres,mysql&theme=dark&perline=12" />
+
+<img src="https://skillicons.dev/icons?i=mongodb,redis,sqlite,linux,windows,ubuntu,debian,arch,docker,kubernetes,nginx,cloudflare&theme=dark&perline=12" />
+
+<img src="https://skillicons.dev/icons?i=aws,gcp,git,github,githubactions,bash,powershell,vscode,visualstudio,androidstudio,cmake&theme=dark&perline=12" />
+
 
 ### activity
 
