@@ -4,6 +4,7 @@
 systems · networking · reverse engineering
 
 interested in low-level internals, performance and automation.
+-- old repos deleted --
 
 ![views](https://komarev.com/ghpvc/?username=snipe1337&label=views&color=555555&style=flat-square)
 ![followers](https://img.shields.io/github/followers/snipe1337?label=followers&style=flat-square&color=555555)
